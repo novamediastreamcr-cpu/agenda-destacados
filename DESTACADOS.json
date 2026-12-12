@@ -1,0 +1,145 @@
+{
+  "eventos": [
+    {
+      "id": "borussia-dortmund-vs-augsburg",
+      "destacado": true,
+      "estado": "on",
+      "categoria": "ALEMANIA",
+      "competicion": "Bundesliga",
+      "homeTeam": "Borussia Dortmund",
+      "homeLogo": "",
+      "awayTeam": "Augsburg",
+      "awayLogo": "",
+      "hora": "08:30",
+      "colorIzquierdo": "#fde100",
+      "colorDerecho": "#ba0c2f",
+      "opciones": [
+        {
+          "nombre": "ESPN 2",
+          "url": "https://tvf90.com/online.php?stream=espn2",
+          "calidad": "1080p"
+        },
+        {
+          "nombre": "Universo",
+          "url": "https://tvf90.com/online.php?stream=universo",
+          "calidad": "720p"
+        }
+      ]
+    },
+    {
+      "id": "liverpool-vs-leeds",
+      "destacado": true,
+      "estado": "on",
+      "categoria": "INGLATERRA",
+      "competicion": "Premier League",
+      "homeTeam": "Liverpool",
+      "homeLogo": "",
+      "awayTeam": "Leeds",
+      "awayLogo": "",
+      "hora": "09:00",
+      "colorIzquierdo": "#c8102e",
+      "colorDerecho": "#1d428a",
+      "opciones": [
+        {
+          "nombre": "Telemundo",
+          "url": "https://tvf90.com/online.php?stream=telemundo",
+          "calidad": "1080p"
+        }
+      ]
+    },
+    {
+      "id": "psg-vs-paris-fc",
+      "destacado": true,
+      "estado": "on",
+      "categoria": "FRANCIA",
+      "competicion": "Ligue 1",
+      "homeTeam": "PSG",
+      "homeLogo": "",
+      "awayTeam": "Paris FC",
+      "awayLogo": "",
+      "hora": "10:15",
+      "colorIzquierdo": "#004170",
+      "colorDerecho": "#0055a4",
+      "opciones": [
+        {
+          "nombre": "ESPN 3",
+          "url": "https://tvf90.com/online.php?stream=espn3",
+          "calidad": "1080p"
+        }
+      ]
+    },
+    {
+      "id": "palmeiras-vs-mamelodi-sundowns",
+      "destacado": true,
+      "estado": "on",
+      "categoria": "INTERNACIONAL",
+      "competicion": "Internacional",
+      "homeTeam": "Palmeiras",
+      "homeLogo": "",
+      "awayTeam": "Mamelodi Sundowns",
+      "awayLogo": "",
+      "hora": "11:00",
+      "colorIzquierdo": "#006437",
+      "colorDerecho": "#ffd100",
+      "opciones": [
+        {
+          "nombre": "SporTV",
+          "url": "https://tvf90.com/online.php?stream=sportv",
+          "calidad": "1080p"
+        }
+      ]
+    },
+    {
+      "id": "malaga-vs-barcelona",
+      "destacado": true,
+      "estado": "on",
+      "categoria": "ESPAÑA",
+      "competicion": "LaLiga",
+      "homeTeam": "Málaga",
+      "homeLogo": "",
+      "awayTeam": "Barcelona",
+      "awayLogo": "",
+      "hora": "11:30",
+      "colorIzquierdo": "#0055a4",
+      "colorDerecho": "#a50044",
+      "opciones": [
+        {
+          "nombre": "ESPN 2",
+          "url": "https://tvf90.com/online.php?stream=espn2",
+          "calidad": "1080p"
+        },
+        {
+          "nombre": "ESPN Deportes",
+          "url": "https://tvf90.com/online.php?stream=espndeportes",
+          "calidad": "720p"
+        }
+      ]
+    },
+    {
+      "id": "manchester-city-vs-chelsea",
+      "destacado": true,
+      "estado": "on",
+      "categoria": "INGLATERRA",
+      "competicion": "Premier League",
+      "homeTeam": "Manchester City",
+      "homeLogo": "",
+      "awayTeam": "Chelsea",
+      "awayLogo": "",
+      "hora": "11:30",
+      "colorIzquierdo": "#6cabdd",
+      "colorDerecho": "#034694",
+      "opciones": [
+        {
+          "nombre": "ESPN",
+          "url": "https://tvf90.com/online.php?stream=espn",
+          "calidad": "1080p"
+        },
+        {
+          "nombre": "Telemundo",
+          "url": "https://tvf90.com/online.php?stream=telemundo",
+          "calidad": "720p"
+        }
+      ]
+    }
+  ]
+}
