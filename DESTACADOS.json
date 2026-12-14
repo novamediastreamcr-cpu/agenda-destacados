@@ -1,128 +1,75 @@
 {
   "eventos": [
     {
-      "id": "atletico-madrid-vs-valencia",
-      "destacado": true,
-      "estado": "on",
-      "categoria": "ESPAÑA",
-      "competicion": "LaLiga",
-      "homeTeam": "Atlético Madrid",
-      "homeLogo": "",
-      "awayTeam": "Valencia",
-      "awayLogo": "",
-      "hora": "07:00",
-      "colorIzquierdo": "#cb3524",
-      "colorDerecho": "#ff6600",
-      "opciones": [
-        {
-          "nombre": "DSports",
-          "url": "https://tvf90.com/online.php?stream=dsports",
-          "calidad": "1080p"
-        },
-        {
-          "nombre": "ESPN Deportes",
-          "url": "https://tvf90.com/online.php?stream=espndeportes",
-          "calidad": "720p"
-        }
-      ]
-    },
-    {
-      "id": "arsenal-vs-bournemouth",
-      "destacado": true,
-      "estado": "on",
-      "categoria": "INGLATERRA",
-      "competicion": "Premier League",
-      "homeTeam": "Arsenal",
-      "homeLogo": "",
-      "awayTeam": "Bournemouth",
-      "awayLogo": "",
-      "hora": "08:00",
-      "colorIzquierdo": "#ef0107",
-      "colorDerecho": "#da291c",
-      "opciones": [
-        {
-          "nombre": "ESPN",
-          "url": "https://tvf90.com/online.php?stream=espn",
-          "calidad": "1080p"
-        }
-      ]
-    },
-    {
-      "id": "hoffenheim-vs-bayern-munich",
-      "destacado": true,
-      "estado": "on",
-      "categoria": "ALEMANIA",
-      "competicion": "Bundesliga",
-      "homeTeam": "Hoffenheim",
-      "homeLogo": "",
-      "awayTeam": "Bayern Munich",
-      "awayLogo": "",
-      "hora": "10:30",
-      "colorIzquierdo": "#1c63b7",
-      "colorDerecho": "#dc052d",
-      "opciones": [
-        {
-          "nombre": "ESPN",
-          "url": "https://tvf90.com/online.php?stream=espn",
-          "calidad": "1080p"
-        }
-      ]
-    },
-    {
-      "id": "crystal-palace-vs-manchester-united",
-      "destacado": true,
-      "estado": "on",
-      "categoria": "INGLATERRA",
-      "competicion": "Premier League",
-      "homeTeam": "Crystal Palace",
-      "homeLogo": "",
-      "awayTeam": "Manchester United",
-      "awayLogo": "",
-      "hora": "13:00",
-      "colorIzquierdo": "#1b458f",
-      "colorDerecho": "#da291c",
-      "opciones": [
-        {
-          "nombre": "Disney+ 18",
-          "url": "https://tvf90.com/online.php?stream=disney18",
-          "calidad": "1080p"
-        }
-      ]
-    },
-    {
-      "id": "napoli-vs-milan",
+      "id": "juventus-vs-monza",
       "destacado": true,
       "estado": "on",
       "categoria": "ITALIA",
       "competicion": "Serie A",
-      "homeTeam": "Napoli",
+      "homeTeam": "Juventus",
       "homeLogo": "",
-      "awayTeam": "Milan",
+      "awayTeam": "Monza",
       "awayLogo": "",
       "hora": "13:45",
-      "colorIzquierdo": "#12a0d7",
-      "colorDerecho": "#fb090b",
+      "colorIzquierdo": "#000000",
+      "colorDerecho": "#e30613",
       "opciones": [
         {
-          "nombre": "ESPN",
-          "url": "https://tvf90.com/online.php?stream=espn",
+          "nombre": "Disney+ 3",
+          "url": "https://tvf90.com/online.php?stream=disney3",
           "calidad": "1080p"
+        },
+        {
+          "nombre": "ESPN 5",
+          "url": "https://tvf90.com/online.php?stream=espn5",
+          "calidad": "720p"
         }
       ]
     },
     {
-      "id": "real-madrid-vs-osasuna",
+      "id": "hull-city-vs-tottenham",
+      "destacado": true,
+      "estado": "on",
+      "categoria": "INGLATERRA",
+      "competicion": "Premier League",
+      "homeTeam": "Hull City",
+      "homeLogo": "",
+      "awayTeam": "Tottenham",
+      "awayLogo": "",
+      "hora": "14:00",
+      "colorIzquierdo": "#f5a12d",
+      "colorDerecho": "#132257",
+      "opciones": [
+        {
+          "nombre": "Disney+ 4",
+          "url": "https://tvf90.com/online.php?stream=disney4",
+          "calidad": "1080p"
+        },
+        {
+          "nombre": "ESPN",
+          "url": "https://tvf90.com/online.php?stream=espn",
+          "calidad": "720p"
+        },
+        {
+          "nombre": "Universo",
+          "url": "https://tvf90.com/online.php?stream=universo",
+          "calidad": "720p"
+        }
+      ]
+    },
+    {
+      "id": "espanyol-vs-celta-vigo",
       "destacado": true,
       "estado": "on",
       "categoria": "ESPAÑA",
       "competicion": "LaLiga",
-      "homeTeam": "Real Madrid",
+      "homeTeam": "Espanyol",
       "homeLogo": "",
-      "awayTeam": "Osasuna",
+      "awayTeam": "Celta Vigo",
       "awayLogo": "",
       "hora": "14:00",
-      "colorIzquierdo": "#ffffff",
-      "colorDerecho": "#d91a21",
+      "colorIzquierdo": "#007fc8",
+      "colorDerecho": "#8ac3ee",
       "opciones": [
         {
           "nombre": "DSports",
@@ -137,28 +84,23 @@
       ]
     },
     {
-      "id": "guadalajara-vs-cruz-azul",
+      "id": "benfica-vs-sporting-braga",
       "destacado": true,
       "estado": "on",
-      "categoria": "MÉXICO",
-      "competicion": "Liga MX",
-      "homeTeam": "Guadalajara",
+      "categoria": "PORTUGAL",
+      "competicion": "Primeira Liga",
+      "homeTeam": "Benfica",
       "homeLogo": "",
-      "awayTeam": "Cruz Azul",
+      "awayTeam": "Sporting Braga",
       "awayLogo": "",
-      "hora": "20:07",
-      "colorIzquierdo": "#ce0e2d",
-      "colorDerecho": "#0055a5",
+      "hora": "14:15",
+      "colorIzquierdo": "#e30613",
+      "colorDerecho": "#b5191d",
       "opciones": [
         {
-          "nombre": "Amazon Prime 1",
-          "url": "https://tvf90.com/online.php?stream=amazon1",
+          "nombre": "DSports 2",
+          "url": "https://tvf90.com/online.php?stream=dsports2",
           "calidad": "1080p"
-        },
-        {
-          "nombre": "Telemundo",
-          "url": "https://tvf90.com/online.php?stream=telemundo",
-          "calidad": "720p"
         }
       ]
     }
