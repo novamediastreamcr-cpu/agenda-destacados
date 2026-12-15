@@ -1,105 +1,43 @@
 {
   "eventos": [
     {
-      "id": "juventus-vs-monza",
-      "destacado": true,
-      "estado": "on",
-      "categoria": "ITALIA",
-      "competicion": "Serie A",
-      "homeTeam": "Juventus",
-      "homeLogo": "",
-      "awayTeam": "Monza",
-      "awayLogo": "",
-      "hora": "13:45",
-      "colorIzquierdo": "#000000",
-      "colorDerecho": "#e30613",
-      "opciones": [
-        {
-          "nombre": "Disney+ 3",
-          "url": "https://tvf90.com/online.php?stream=disney3",
-          "calidad": "1080p"
-        },
-        {
-          "nombre": "ESPN 5",
-          "url": "https://tvf90.com/online.php?stream=espn5",
-          "calidad": "720p"
-        }
-      ]
-    },
-    {
-      "id": "hull-city-vs-tottenham",
-      "destacado": true,
-      "estado": "on",
-      "categoria": "INGLATERRA",
-      "competicion": "Premier League",
-      "homeTeam": "Hull City",
-      "homeLogo": "",
-      "awayTeam": "Tottenham",
-      "awayLogo": "",
-      "hora": "14:00",
-      "colorIzquierdo": "#f5a12d",
-      "colorDerecho": "#132257",
-      "opciones": [
-        {
-          "nombre": "Disney+ 4",
-          "url": "https://tvf90.com/online.php?stream=disney4",
-          "calidad": "1080p"
-        },
-        {
-          "nombre": "ESPN",
-          "url": "https://tvf90.com/online.php?stream=espn",
-          "calidad": "720p"
-        },
-        {
-          "nombre": "Universo",
-          "url": "https://tvf90.com/online.php?stream=universo",
-          "calidad": "720p"
-        }
-      ]
-    },
-    {
-      "id": "espanyol-vs-celta-vigo",
+      "id": "real-zaragoza-vs-barcelona",
       "destacado": true,
       "estado": "on",
       "categoria": "ESPAÑA",
-      "competicion": "LaLiga",
-      "homeTeam": "Espanyol",
+      "competicion": "Copa del Rey",
+      "homeTeam": "Real Zaragoza",
       "homeLogo": "",
-      "awayTeam": "Celta Vigo",
+      "awayTeam": "Barcelona",
       "awayLogo": "",
       "hora": "14:00",
-      "colorIzquierdo": "#007fc8",
-      "colorDerecho": "#8ac3ee",
+      "colorIzquierdo": "#0055a5",
+      "colorDerecho": "#a50044",
       "opciones": [
-        {
-          "nombre": "DSports",
-          "url": "https://tvf90.com/online.php?stream=dsports",
-          "calidad": "1080p"
-        },
         {
           "nombre": "ESPN Deportes",
           "url": "https://tvf90.com/online.php?stream=espndeportes",
-          "calidad": "720p"
+          "calidad": "1080p"
         }
       ]
     },
     {
-      "id": "benfica-vs-sporting-braga",
+      "id": "manchester-city-vs-bradford-city",
       "destacado": true,
       "estado": "on",
-      "categoria": "PORTUGAL",
-      "competicion": "Primeira Liga",
-      "homeTeam": "Benfica",
+      "categoria": "INGLATERRA",
+      "competicion": "EFL Cup",
+      "homeTeam": "Manchester City",
       "homeLogo": "",
-      "awayTeam": "Sporting Braga",
+      "awayTeam": "Bradford City",
       "awayLogo": "",
-      "hora": "14:15",
-      "colorIzquierdo": "#e30613",
-      "colorDerecho": "#b5191d",
+      "hora": "14:00",
+      "colorIzquierdo": "#6cabdd",
+      "colorDerecho": "#7a1c24",
       "opciones": [
         {
-          "nombre": "DSports 2",
-          "url": "https://tvf90.com/online.php?stream=dsports2",
+          "nombre": "ESPN",
+          "url": "https://tvf90.com/online.php?stream=espn",
           "calidad": "1080p"
         }
       ]
