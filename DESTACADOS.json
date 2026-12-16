@@ -1,39 +1,65 @@
 {
   "eventos": [
     {
-      "id": "real-zaragoza-vs-barcelona",
+      "id": "psg-vs-mamelodi-sundowns",
+      "destacado": true,
+      "estado": "on",
+      "categoria": "INTERNACIONAL",
+      "competicion": "Partido Internacional",
+      "homeTeam": "PSG",
+      "homeLogo": "",
+      "awayTeam": "Mamelodi Sundowns",
+      "awayLogo": "",
+      "hora": "10:00",
+      "colorIzquierdo": "#004170",
+      "colorDerecho": "#006633",
+      "opciones": [
+        {
+          "nombre": "TUDN MX",
+          "url": "https://tvf90.com/online.php?stream=tudn_mx",
+          "calidad": "1080p"
+        },
+        {
+          "nombre": "SporTV",
+          "url": "https://tvf90.com/online.php?stream=sportv",
+          "calidad": "720p"
+        }
+      ]
+    },
+    {
+      "id": "arosa-vs-atletico-madrid",
       "destacado": true,
       "estado": "on",
       "categoria": "ESPAÑA",
       "competicion": "Copa del Rey",
-      "homeTeam": "Real Zaragoza",
+      "homeTeam": "Arosa",
       "homeLogo": "",
-      "awayTeam": "Barcelona",
+      "awayTeam": "Atlético Madrid",
       "awayLogo": "",
       "hora": "14:00",
       "colorIzquierdo": "#0055a5",
-      "colorDerecho": "#a50044",
+      "colorDerecho": "#cb3524",
       "opciones": [
         {
-          "nombre": "ESPN Deportes",
-          "url": "https://tvf90.com/online.php?stream=espndeportes",
+          "nombre": "ESPN 2",
+          "url": "https://tvf90.com/online.php?stream=espn2",
           "calidad": "1080p"
         }
       ]
     },
     {
-      "id": "manchester-city-vs-bradford-city",
+      "id": "liverpool-vs-bournemouth",
       "destacado": true,
       "estado": "on",
       "categoria": "INGLATERRA",
-      "competicion": "EFL Cup",
-      "homeTeam": "Manchester City",
+      "competicion": "Premier League",
+      "homeTeam": "Liverpool",
       "homeLogo": "",
-      "awayTeam": "Bradford City",
+      "awayTeam": "Bournemouth",
       "awayLogo": "",
       "hora": "14:00",
-      "colorIzquierdo": "#6cabdd",
-      "colorDerecho": "#7a1c24",
+      "colorIzquierdo": "#c8102e",
+      "colorDerecho": "#da291c",
       "opciones": [
         {
           "nombre": "ESPN",
