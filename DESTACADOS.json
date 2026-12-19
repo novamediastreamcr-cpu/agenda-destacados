@@ -1,18 +1,18 @@
 {
   "eventos": [
     {
-      "id": "sorteo-conmebol-libertadores-sudamericana-2027",
+      "id": "manchester-city-vs-hull-city",
       "destacado": true,
       "estado": "on",
-      "categoria": "CONMEBOL",
-      "competicion": "Sorteo Copa Libertadores y Sudamericana 2027",
-      "homeTeam": "Copa Libertadores",
+      "categoria": "INGLATERRA",
+      "competicion": "Fútbol Inglés",
+      "homeTeam": "Manchester City",
       "homeLogo": "",
-      "awayTeam": "Copa Sudamericana",
+      "awayTeam": "Hull City",
       "awayLogo": "",
       "hora": "09:00",
-      "colorIzquierdo": "#d4af37",
-      "colorDerecho": "#003366",
+      "colorIzquierdo": "#6cabdd",
+      "colorDerecho": "#f5a12d",
       "opciones": [
         {
           "nombre": "ESPN",
@@ -22,18 +22,107 @@
       ]
     },
     {
-      "id": "real-avila-vs-real-madrid",
+      "id": "milan-vs-como",
+      "destacado": true,
+      "estado": "on",
+      "categoria": "ITALIA",
+      "competicion": "Serie A",
+      "homeTeam": "Milan",
+      "homeLogo": "",
+      "awayTeam": "Como",
+      "awayLogo": "",
+      "hora": "11:00",
+      "colorIzquierdo": "#fb090b",
+      "colorDerecho": "#0055a5",
+      "opciones": [
+        {
+          "nombre": "ESPN 2",
+          "url": "https://tvf90.com/online.php?stream=espn2",
+          "calidad": "1080p"
+        }
+      ]
+    },
+    {
+      "id": "rb-leipzig-vs-borussia-dortmund",
+      "destacado": true,
+      "estado": "on",
+      "categoria": "ALEMANIA",
+      "competicion": "Bundesliga",
+      "homeTeam": "RB Leipzig",
+      "homeLogo": "",
+      "awayTeam": "Borussia Dortmund",
+      "awayLogo": "",
+      "hora": "11:30",
+      "colorIzquierdo": "#dd0741",
+      "colorDerecho": "#fde100",
+      "opciones": [
+        {
+          "nombre": "Disney+ 18",
+          "url": "https://tvf90.com/online.php?stream=disney18",
+          "calidad": "1080p"
+        }
+      ]
+    },
+    {
+      "id": "liverpool-vs-tottenham",
+      "destacado": true,
+      "estado": "on",
+      "categoria": "INGLATERRA",
+      "competicion": "Premier League",
+      "homeTeam": "Liverpool",
+      "homeLogo": "",
+      "awayTeam": "Tottenham",
+      "awayLogo": "",
+      "hora": "11:30",
+      "colorIzquierdo": "#c8102e",
+      "colorDerecho": "#132257",
+      "opciones": [
+        {
+          "nombre": "ESPN",
+          "url": "https://tvf90.com/online.php?stream=espn",
+          "calidad": "1080p"
+        },
+        {
+          "nombre": "Telemundo",
+          "url": "https://tvf90.com/online.php?stream=telemundo",
+          "calidad": "1080p"
+        }
+      ]
+    },
+    {
+      "id": "roma-vs-juventus",
+      "destacado": true,
+      "estado": "on",
+      "categoria": "ITALIA",
+      "competicion": "Serie A",
+      "homeTeam": "Roma",
+      "homeLogo": "",
+      "awayTeam": "Juventus",
+      "awayLogo": "",
+      "hora": "13:45",
+      "colorIzquierdo": "#8e1f2f",
+      "colorDerecho": "#000000",
+      "opciones": [
+        {
+          "nombre": "ESPN 3",
+          "url": "https://tvf90.com/online.php?stream=espn3",
+          "calidad": "1080p"
+        }
+      ]
+    },
+    {
+      "id": "barcelona-vs-real-sociedad",
       "destacado": true,
       "estado": "on",
       "categoria": "ESPAÑA",
-      "competicion": "Copa del Rey",
-      "homeTeam": "Real Ávila",
+      "competicion": "LaLiga",
+      "homeTeam": "Barcelona",
       "homeLogo": "",
-      "awayTeam": "Real Madrid",
+      "awayTeam": "Real Sociedad",
       "awayLogo": "",
       "hora": "14:00",
-      "colorIzquierdo": "#7a003c",
-      "colorDerecho": "#ffffff",
+      "colorIzquierdo": "#004d98",
+      "colorDerecho": "#0067b1",
       "opciones": [
         {
           "nombre": "ESPN",
@@ -43,6 +132,37 @@
         {
           "nombre": "ESPN Deportes",
           "url": "https://tvf90.com/online.php?stream=espndeportes",
+          "calidad": "1080p"
+        }
+      ]
+    },
+    {
+      "id": "river-plate-vs-belgrano",
+      "destacado": true,
+      "estado": "on",
+      "categoria": "ARGENTINA",
+      "competicion": "Liga Argentina",
+      "homeTeam": "River Plate",
+      "homeLogo": "",
+      "awayTeam": "Belgrano",
+      "awayLogo": "",
+      "hora": "16:30",
+      "colorIzquierdo": "#e30613",
+      "colorDerecho": "#00a6e2",
+      "opciones": [
+        {
+          "nombre": "ESPN 5",
+          "url": "https://tvf90.com/online.php?stream=espn5",
+          "calidad": "1080p"
+        },
+        {
+          "nombre": "ESPN Premium",
+          "url": "https://tvf90.com/online.php?stream=espnpremium",
+          "calidad": "1080p"
+        },
+        {
+          "nombre": "TNT Sports",
+          "url": "https://tvf90.com/online.php?stream=tntsports",
           "calidad": "1080p"
         }
       ]
