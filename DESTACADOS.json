@@ -1,44 +1,18 @@
 {
   "eventos": [
     {
-      "id": "celta-vigo-vs-atletico-madrid",
-      "destacado": true,
-      "estado": "on",
-      "categoria": "ESPAÑA",
-      "competicion": "LaLiga",
-      "homeTeam": "Celta Vigo",
-      "homeLogo": "",
-      "awayTeam": "Atlético Madrid",
-      "awayLogo": "",
-      "hora": "09:15",
-      "colorIzquierdo": "#87ceeb",
-      "colorDerecho": "#cb3524",
-      "opciones": [
-        {
-          "nombre": "ESPN 2",
-          "url": "https://tvf90.com/online.php?stream=espn2",
-          "calidad": "1080p"
-        },
-        {
-          "nombre": "ESPN Deportes",
-          "url": "https://tvf90.com/online.php?stream=espndeportes",
-          "calidad": "1080p"
-        }
-      ]
-    },
-    {
-      "id": "arsenal-vs-manchester-united",
+      "id": "chelsea-vs-aston-villa",
       "destacado": true,
       "estado": "on",
       "categoria": "INGLATERRA",
       "competicion": "Premier League",
-      "homeTeam": "Arsenal",
+      "homeTeam": "Chelsea",
       "homeLogo": "",
-      "awayTeam": "Manchester United",
+      "awayTeam": "Aston Villa",
       "awayLogo": "",
-      "hora": "10:30",
-      "colorIzquierdo": "#ef0107",
-      "colorDerecho": "#da291c",
+      "hora": "14:00",
+      "colorIzquierdo": "#034694",
+      "colorDerecho": "#670e36",
       "opciones": [
         {
           "nombre": "ESPN",
@@ -46,76 +20,29 @@
           "calidad": "1080p"
         },
         {
-          "nombre": "Telemundo",
-          "url": "https://tvf90.com/online.php?stream=telemundo",
+          "nombre": "Universo",
+          "url": "https://tvf90.com/online.php?stream=universo",
           "calidad": "1080p"
         }
       ]
     },
     {
-      "id": "deportivo-la-coruna-vs-real-madrid",
+      "id": "athletic-club-vs-real-betis",
       "destacado": true,
       "estado": "on",
       "categoria": "ESPAÑA",
       "competicion": "LaLiga",
-      "homeTeam": "Deportivo La Coruña",
+      "homeTeam": "Athletic Club",
       "homeLogo": "",
-      "awayTeam": "Real Madrid",
+      "awayTeam": "Real Betis",
       "awayLogo": "",
       "hora": "14:00",
-      "colorIzquierdo": "#0055a5",
-      "colorDerecho": "#ffffff",
+      "colorIzquierdo": "#ee2523",
+      "colorDerecho": "#0bb363",
       "opciones": [
         {
           "nombre": "DSports",
           "url": "https://tvf90.com/online.php?stream=dsports",
-          "calidad": "1080p"
-        },
-        {
-          "nombre": "ESPN Deportes",
-          "url": "https://tvf90.com/online.php?stream=espndeportes",
-          "calidad": "1080p"
-        }
-      ]
-    },
-    {
-      "id": "despedida-carlos-tevez",
-      "destacado": true,
-      "estado": "on",
-      "categoria": "ARGENTINA",
-      "competicion": "Partido Despedida",
-      "homeTeam": "Despedida",
-      "homeLogo": "",
-      "awayTeam": "Carlos Tevez",
-      "awayLogo": "",
-      "hora": "16:00",
-      "colorIzquierdo": "#0033a0",
-      "colorDerecho": "#ffd100",
-      "opciones": [
-        {
-          "nombre": "ESPN",
-          "url": "https://tvf90.com/online.php?stream=espn",
-          "calidad": "1080p"
-        }
-      ]
-    },
-    {
-      "id": "municipal-vs-xelaju-mc",
-      "destacado": true,
-      "estado": "on",
-      "categoria": "GUATEMALA",
-      "competicion": "Liga Guate Banrural",
-      "homeTeam": "Municipal",
-      "homeLogo": "",
-      "awayTeam": "Xelajú MC",
-      "awayLogo": "",
-      "hora": "18:00",
-      "colorIzquierdo": "#d6001c",
-      "colorDerecho": "#002f6c",
-      "opciones": [
-        {
-          "nombre": "Fox Deportes",
-          "url": "https://tvf90.com/online.php?stream=foxdeportes",
           "calidad": "1080p"
         }
       ]
