@@ -1,48 +1,48 @@
 {
   "eventos": [
     {
-      "id": "chelsea-vs-aston-villa",
+      "id": "copa-argentina-2027-sorteo-oficial",
       "destacado": true,
       "estado": "on",
-      "categoria": "INGLATERRA",
-      "competicion": "Premier League",
-      "homeTeam": "Chelsea",
+      "categoria": "ARGENTINA",
+      "competicion": "Copa Argentina",
+      "homeTeam": "Copa Argentina 2027",
       "homeLogo": "",
-      "awayTeam": "Aston Villa",
+      "awayTeam": "Sorteo Oficial",
       "awayLogo": "",
-      "hora": "14:00",
-      "colorIzquierdo": "#034694",
-      "colorDerecho": "#670e36",
+      "hora": "11:00",
+      "colorIzquierdo": "#74acdf",
+      "colorDerecho": "#0033a0",
       "opciones": [
         {
-          "nombre": "ESPN",
-          "url": "https://tvf90.com/online.php?stream=espn",
-          "calidad": "1080p"
-        },
-        {
-          "nombre": "Universo",
-          "url": "https://tvf90.com/online.php?stream=universo",
+          "nombre": "TyC Sports",
+          "url": "https://tvf90.com/online.php?stream=tycsports",
           "calidad": "1080p"
         }
       ]
     },
     {
-      "id": "athletic-club-vs-real-betis",
+      "id": "inter-milan-vs-lazio",
       "destacado": true,
       "estado": "on",
-      "categoria": "ESPAÑA",
-      "competicion": "LaLiga",
-      "homeTeam": "Athletic Club",
+      "categoria": "ITALIA",
+      "competicion": "Serie A",
+      "homeTeam": "Inter Milan",
       "homeLogo": "",
-      "awayTeam": "Real Betis",
+      "awayTeam": "Lazio",
       "awayLogo": "",
       "hora": "14:00",
-      "colorIzquierdo": "#ee2523",
-      "colorDerecho": "#0bb363",
+      "colorIzquierdo": "#010e80",
+      "colorDerecho": "#87d8f7",
       "opciones": [
         {
           "nombre": "DSports",
           "url": "https://tvf90.com/online.php?stream=dsports",
+          "calidad": "1080p"
+        },
+        {
+          "nombre": "Telemundo",
+          "url": "https://tvf90.com/online.php?stream=telemundo",
           "calidad": "1080p"
         }
       ]
