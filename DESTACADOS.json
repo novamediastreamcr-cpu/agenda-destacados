@@ -1,48 +1,22 @@
 {
   "eventos": [
     {
-      "id": "copa-argentina-2027-sorteo-oficial",
+      "id": "al-nasrr-vs-al-ahli",
       "destacado": true,
       "estado": "on",
-      "categoria": "ARGENTINA",
-      "competicion": "Copa Argentina",
-      "homeTeam": "Copa Argentina 2027",
+      "categoria": "ARABIA SAUDITA",
+      "competicion": "Saudi Pro League",
+      "homeTeam": "Al Nasrr",
       "homeLogo": "",
-      "awayTeam": "Sorteo Oficial",
+      "awayTeam": "Al Ahli",
       "awayLogo": "",
-      "hora": "11:00",
-      "colorIzquierdo": "#74acdf",
-      "colorDerecho": "#0033a0",
+      "hora": "10:00",
+      "colorIzquierdo": "#ffdd00",
+      "colorDerecho": "#006c35",
       "opciones": [
         {
-          "nombre": "TyC Sports",
-          "url": "https://tvf90.com/online.php?stream=tycsports",
-          "calidad": "1080p"
-        }
-      ]
-    },
-    {
-      "id": "inter-milan-vs-lazio",
-      "destacado": true,
-      "estado": "on",
-      "categoria": "ITALIA",
-      "competicion": "Serie A",
-      "homeTeam": "Inter Milan",
-      "homeLogo": "",
-      "awayTeam": "Lazio",
-      "awayLogo": "",
-      "hora": "14:00",
-      "colorIzquierdo": "#010e80",
-      "colorDerecho": "#87d8f7",
-      "opciones": [
-        {
-          "nombre": "DSports",
-          "url": "https://tvf90.com/online.php?stream=dsports",
-          "calidad": "1080p"
-        },
-        {
-          "nombre": "Telemundo",
-          "url": "https://tvf90.com/online.php?stream=telemundo",
+          "nombre": "Fox Deportes",
+          "url": "https://tvf90.com/online.php?stream=foxdeportes",
           "calidad": "1080p"
         }
       ]
