@@ -1,3 +1,87 @@
 {
-  "eventos": []
+  "eventos": [
+    {
+      "id": "hull-city-vs-liverpool",
+      "destacado": true,
+      "estado": "on",
+      "categoria": "INGLATERRA",
+      "competicion": "Premier League",
+      "homeTeam": "Hull City",
+      "homeLogo": "",
+      "awayTeam": "Liverpool",
+      "awayLogo": "",
+      "hora": "11:30",
+      "colorIzquierdo": "#f5a623",
+      "colorDerecho": "#c8102e",
+      "opciones": [
+        {
+          "nombre": "ESPN",
+          "url": "https://tvf90.com/online.php?stream=espn",
+          "calidad": "1080p"
+        },
+        {
+          "nombre": "Telemundo",
+          "url": "https://tvf90.com/online.php?stream=telemundo",
+          "calidad": "1080p"
+        },
+        {
+          "nombre": "Universo",
+          "url": "https://tvf90.com/online.php?stream=universo",
+          "calidad": "1080p"
+        }
+      ]
+    },
+    {
+      "id": "newcastle-vs-manchester-city",
+      "destacado": true,
+      "estado": "on",
+      "categoria": "INGLATERRA",
+      "competicion": "Premier League",
+      "homeTeam": "Newcastle",
+      "homeLogo": "",
+      "awayTeam": "Manchester City",
+      "awayLogo": "",
+      "hora": "14:00",
+      "colorIzquierdo": "#241f20",
+      "colorDerecho": "#6cabdd",
+      "opciones": [
+        {
+          "nombre": "ESPN",
+          "url": "https://tvf90.com/online.php?stream=espn",
+          "calidad": "1080p"
+        },
+        {
+          "nombre": "Telemundo",
+          "url": "https://tvf90.com/online.php?stream=telemundo",
+          "calidad": "1080p"
+        },
+        {
+          "nombre": "Universo",
+          "url": "https://tvf90.com/online.php?stream=universo",
+          "calidad": "1080p"
+        }
+      ]
+    },
+    {
+      "id": "toros-del-6",
+      "destacado": true,
+      "estado": "on",
+      "categoria": "COSTA RICA",
+      "competicion": "Toros del 6",
+      "homeTeam": "Toros del 6",
+      "homeLogo": "",
+      "awayTeam": "",
+      "awayLogo": "",
+      "hora": "19:30",
+      "colorIzquierdo": "#cc0000",
+      "colorDerecho": "#111111",
+      "opciones": [
+        {
+          "nombre": "Canal 6",
+          "url": "https://dtwn0mjllww8x.cloudfront.net/0_3/index.m3u8",
+          "calidad": "1080p"
+        }
+      ]
+    }
+  ]
 }
