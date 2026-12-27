@@ -1,18 +1,18 @@
 {
   "eventos": [
     {
-      "id": "hull-city-vs-liverpool",
+      "id": "coventry-city-vs-chelsea",
       "destacado": true,
       "estado": "on",
       "categoria": "INGLATERRA",
       "competicion": "Premier League",
-      "homeTeam": "Hull City",
+      "homeTeam": "Coventry City",
       "homeLogo": "",
-      "awayTeam": "Liverpool",
+      "awayTeam": "Chelsea",
       "awayLogo": "",
-      "hora": "11:30",
-      "colorIzquierdo": "#f5a623",
-      "colorDerecho": "#c8102e",
+      "hora": "08:00",
+      "colorIzquierdo": "#6fbde9",
+      "colorDerecho": "#034694",
       "opciones": [
         {
           "nombre": "ESPN",
@@ -22,28 +22,23 @@
         {
           "nombre": "Telemundo",
           "url": "https://tvf90.com/online.php?stream=telemundo",
-          "calidad": "1080p"
-        },
-        {
-          "nombre": "Universo",
-          "url": "https://tvf90.com/online.php?stream=universo",
           "calidad": "1080p"
         }
       ]
     },
     {
-      "id": "newcastle-vs-manchester-city",
+      "id": "manchester-united-vs-nottingham",
       "destacado": true,
       "estado": "on",
       "categoria": "INGLATERRA",
       "competicion": "Premier League",
-      "homeTeam": "Newcastle",
+      "homeTeam": "Manchester United",
       "homeLogo": "",
-      "awayTeam": "Manchester City",
+      "awayTeam": "Nottingham",
       "awayLogo": "",
-      "hora": "14:00",
-      "colorIzquierdo": "#241f20",
-      "colorDerecho": "#6cabdd",
+      "hora": "10:30",
+      "colorIzquierdo": "#da291c",
+      "colorDerecho": "#dd0000",
       "opciones": [
         {
           "nombre": "ESPN",
@@ -54,10 +49,31 @@
           "nombre": "Telemundo",
           "url": "https://tvf90.com/online.php?stream=telemundo",
           "calidad": "1080p"
+        }
+      ]
+    },
+    {
+      "id": "crystal-palace-vs-arsenal",
+      "destacado": true,
+      "estado": "on",
+      "categoria": "INGLATERRA",
+      "competicion": "Premier League",
+      "homeTeam": "Crystal Palace",
+      "homeLogo": "",
+      "awayTeam": "Arsenal",
+      "awayLogo": "",
+      "hora": "13:00",
+      "colorIzquierdo": "#1b458f",
+      "colorDerecho": "#ef0107",
+      "opciones": [
+        {
+          "nombre": "ESPN",
+          "url": "https://tvf90.com/online.php?stream=espn",
+          "calidad": "1080p"
         },
         {
-          "nombre": "Universo",
-          "url": "https://tvf90.com/online.php?stream=universo",
+          "nombre": "Telemundo",
+          "url": "https://tvf90.com/online.php?stream=telemundo",
           "calidad": "1080p"
         }
       ]
@@ -72,7 +88,7 @@
       "homeLogo": "",
       "awayTeam": "",
       "awayLogo": "",
-      "hora": "19:30",
+      "hora": "15:00",
       "colorIzquierdo": "#cc0000",
       "colorDerecho": "#111111",
       "opciones": [
