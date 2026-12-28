@@ -1,84 +1,6 @@
 {
   "eventos": [
     {
-      "id": "coventry-city-vs-chelsea",
-      "destacado": true,
-      "estado": "on",
-      "categoria": "INGLATERRA",
-      "competicion": "Premier League",
-      "homeTeam": "Coventry City",
-      "homeLogo": "",
-      "awayTeam": "Chelsea",
-      "awayLogo": "",
-      "hora": "08:00",
-      "colorIzquierdo": "#6fbde9",
-      "colorDerecho": "#034694",
-      "opciones": [
-        {
-          "nombre": "ESPN",
-          "url": "https://tvf90.com/online.php?stream=espn",
-          "calidad": "1080p"
-        },
-        {
-          "nombre": "Telemundo",
-          "url": "https://tvf90.com/online.php?stream=telemundo",
-          "calidad": "1080p"
-        }
-      ]
-    },
-    {
-      "id": "manchester-united-vs-nottingham",
-      "destacado": true,
-      "estado": "on",
-      "categoria": "INGLATERRA",
-      "competicion": "Premier League",
-      "homeTeam": "Manchester United",
-      "homeLogo": "",
-      "awayTeam": "Nottingham",
-      "awayLogo": "",
-      "hora": "10:30",
-      "colorIzquierdo": "#da291c",
-      "colorDerecho": "#dd0000",
-      "opciones": [
-        {
-          "nombre": "ESPN",
-          "url": "https://tvf90.com/online.php?stream=espn",
-          "calidad": "1080p"
-        },
-        {
-          "nombre": "Telemundo",
-          "url": "https://tvf90.com/online.php?stream=telemundo",
-          "calidad": "1080p"
-        }
-      ]
-    },
-    {
-      "id": "crystal-palace-vs-arsenal",
-      "destacado": true,
-      "estado": "on",
-      "categoria": "INGLATERRA",
-      "competicion": "Premier League",
-      "homeTeam": "Crystal Palace",
-      "homeLogo": "",
-      "awayTeam": "Arsenal",
-      "awayLogo": "",
-      "hora": "13:00",
-      "colorIzquierdo": "#1b458f",
-      "colorDerecho": "#ef0107",
-      "opciones": [
-        {
-          "nombre": "ESPN",
-          "url": "https://tvf90.com/online.php?stream=espn",
-          "calidad": "1080p"
-        },
-        {
-          "nombre": "Telemundo",
-          "url": "https://tvf90.com/online.php?stream=telemundo",
-          "calidad": "1080p"
-        }
-      ]
-    },
-    {
       "id": "toros-del-6",
       "destacado": true,
       "estado": "on",
@@ -88,7 +10,7 @@
       "homeLogo": "",
       "awayTeam": "",
       "awayLogo": "",
-      "hora": "15:00",
+      "hora": "19:30",
       "colorIzquierdo": "#cc0000",
       "colorDerecho": "#111111",
       "opciones": [
