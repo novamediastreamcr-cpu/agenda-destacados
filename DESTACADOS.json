@@ -1,39 +1,60 @@
 {
   "eventos": [
     {
-      "id": "tottenham-vs-brighton",
+      "id": "fulham-vs-arsenal",
       "destacado": true,
       "estado": "on",
       "categoria": "INGLATERRA",
       "competicion": "Premier League",
-      "homeTeam": "Tottenham",
+      "homeTeam": "Fulham",
       "homeLogo": "",
-      "awayTeam": "Brighton",
+      "awayTeam": "Arsenal",
       "awayLogo": "",
       "hora": "13:30",
-      "colorIzquierdo": "#132257",
-      "colorDerecho": "#0057b8",
+      "colorIzquierdo": "#111111",
+      "colorDerecho": "#ef0107",
       "opciones": [
         {
-          "nombre": "ESPN 2",
-          "url": "https://tvf90.com/online.php?stream=espn2",
+          "nombre": "ESPN 3",
+          "url": "https://tvf90.com/online.php?stream=espn3",
           "calidad": "1080p"
         }
       ]
     },
     {
-      "id": "everton-vs-manchester-city",
+      "id": "manchester-united-vs-sunderland",
       "destacado": true,
       "estado": "on",
       "categoria": "INGLATERRA",
       "competicion": "Premier League",
-      "homeTeam": "Everton",
+      "homeTeam": "Manchester United",
       "homeLogo": "",
-      "awayTeam": "Manchester City",
+      "awayTeam": "Sunderland",
+      "awayLogo": "",
+      "hora": "13:30",
+      "colorIzquierdo": "#da291c",
+      "colorDerecho": "#eb172b",
+      "opciones": [
+        {
+          "nombre": "Disney+ 3",
+          "url": "https://tvf90.com/online.php?stream=disney3",
+          "calidad": "1080p"
+        }
+      ]
+    },
+    {
+      "id": "aston-villa-vs-liverpool",
+      "destacado": true,
+      "estado": "on",
+      "categoria": "INGLATERRA",
+      "competicion": "Premier League",
+      "homeTeam": "Aston Villa",
+      "homeLogo": "",
+      "awayTeam": "Liverpool",
       "awayLogo": "",
       "hora": "14:15",
-      "colorIzquierdo": "#003399",
-      "colorDerecho": "#6cabdd",
+      "colorIzquierdo": "#670e36",
+      "colorDerecho": "#c8102e",
       "opciones": [
         {
           "nombre": "ESPN",
@@ -48,6 +69,27 @@
       ]
     },
     {
+      "id": "ipswich-vs-chelsea",
+      "destacado": true,
+      "estado": "on",
+      "categoria": "INGLATERRA",
+      "competicion": "Premier League",
+      "homeTeam": "Ipswich",
+      "homeLogo": "",
+      "awayTeam": "Chelsea",
+      "awayLogo": "",
+      "hora": "14:15",
+      "colorIzquierdo": "#3a64a3",
+      "colorDerecho": "#034694",
+      "opciones": [
+        {
+          "nombre": "Disney+ 7",
+          "url": "https://tvf90.com/online.php?stream=disney7",
+          "calidad": "1080p"
+        }
+      ]
+    },
+    {
       "id": "toros-del-6",
       "destacado": true,
       "estado": "on",
@@ -57,7 +99,7 @@
       "homeLogo": "",
       "awayTeam": "",
       "awayLogo": "",
-      "hora": "14:00",
+      "hora": "19:30",
       "colorIzquierdo": "#cc0000",
       "colorDerecho": "#111111",
       "opciones": [
