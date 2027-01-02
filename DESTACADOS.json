@@ -1,3 +1,192 @@
 {
-  "eventos": []
+  "eventos": [
+    {
+      "id": "brighton-vs-manchester-united",
+      "destacado": true,
+      "estado": "on",
+      "categoria": "INGLATERRA",
+      "competicion": "Premier League",
+      "homeTeam": "Brighton",
+      "homeLogo": "",
+      "awayTeam": "Manchester United",
+      "awayLogo": "",
+      "hora": "06:30",
+      "colorIzquierdo": "#0057b8",
+      "colorDerecho": "#da291c",
+      "opciones": [
+        {
+          "nombre": "ESPN",
+          "url": "https://tvf90.com/online.php?stream=espn",
+          "calidad": "1080p"
+        },
+        {
+          "nombre": "Telemundo",
+          "url": "https://tvf90.com/online.php?stream=telemundo",
+          "calidad": "1080p"
+        }
+      ]
+    },
+    {
+      "id": "rayo-vallecano-vs-atletico-madrid",
+      "destacado": true,
+      "estado": "on",
+      "categoria": "ESPAÑA",
+      "competicion": "LaLiga",
+      "homeTeam": "Rayo Vallecano",
+      "homeLogo": "",
+      "awayTeam": "Atlético Madrid",
+      "awayLogo": "",
+      "hora": "07:00",
+      "colorIzquierdo": "#e53027",
+      "colorDerecho": "#cb3524",
+      "opciones": [
+        {
+          "nombre": "DSports",
+          "url": "https://tvf90.com/online.php?stream=dsports",
+          "calidad": "1080p"
+        },
+        {
+          "nombre": "ESPN Deportes",
+          "url": "https://tvf90.com/online.php?stream=espndeportes",
+          "calidad": "1080p"
+        }
+      ]
+    },
+    {
+      "id": "arsenal-vs-ipswich",
+      "destacado": true,
+      "estado": "on",
+      "categoria": "INGLATERRA",
+      "competicion": "Premier League",
+      "homeTeam": "Arsenal",
+      "homeLogo": "",
+      "awayTeam": "Ipswich",
+      "awayLogo": "",
+      "hora": "09:00",
+      "colorIzquierdo": "#ef0107",
+      "colorDerecho": "#3a64a3",
+      "opciones": [
+        {
+          "nombre": "ESPN",
+          "url": "https://tvf90.com/online.php?stream=espn",
+          "calidad": "1080p"
+        }
+      ]
+    },
+    {
+      "id": "liverpool-vs-coventry-city",
+      "destacado": true,
+      "estado": "on",
+      "categoria": "INGLATERRA",
+      "competicion": "Premier League",
+      "homeTeam": "Liverpool",
+      "homeLogo": "",
+      "awayTeam": "Coventry City",
+      "awayLogo": "",
+      "hora": "09:00",
+      "colorIzquierdo": "#c8102e",
+      "colorDerecho": "#6cabdd",
+      "opciones": [
+        {
+          "nombre": "Telemundo",
+          "url": "https://tvf90.com/online.php?stream=telemundo",
+          "calidad": "1080p"
+        }
+      ]
+    },
+    {
+      "id": "monza-vs-milan",
+      "destacado": true,
+      "estado": "on",
+      "categoria": "ITALIA",
+      "competicion": "Serie A",
+      "homeTeam": "Monza",
+      "homeLogo": "",
+      "awayTeam": "Milan",
+      "awayLogo": "",
+      "hora": "13:45",
+      "colorIzquierdo": "#e30613",
+      "colorDerecho": "#fb090b",
+      "opciones": [
+        {
+          "nombre": "ESPN 2",
+          "url": "https://tvf90.com/online.php?stream=espn2",
+          "calidad": "1080p"
+        },
+        {
+          "nombre": "Telemundo",
+          "url": "https://tvf90.com/online.php?stream=telemundo",
+          "calidad": "1080p"
+        }
+      ]
+    },
+    {
+      "id": "espanyol-vs-barcelona",
+      "destacado": true,
+      "estado": "on",
+      "categoria": "ESPAÑA",
+      "competicion": "LaLiga",
+      "homeTeam": "Espanyol",
+      "homeLogo": "",
+      "awayTeam": "Barcelona",
+      "awayLogo": "",
+      "hora": "14:00",
+      "colorIzquierdo": "#007fc8",
+      "colorDerecho": "#a50044",
+      "opciones": [
+        {
+          "nombre": "ESPN",
+          "url": "https://tvf90.com/online.php?stream=espn",
+          "calidad": "1080p"
+        },
+        {
+          "nombre": "ESPN Deportes",
+          "url": "https://tvf90.com/online.php?stream=espndeportes",
+          "calidad": "1080p"
+        }
+      ]
+    },
+    {
+      "id": "toros-del-6",
+      "destacado": true,
+      "estado": "on",
+      "categoria": "COSTA RICA",
+      "competicion": "Toros del 6",
+      "homeTeam": "Toros del 6",
+      "homeLogo": "",
+      "awayTeam": "",
+      "awayLogo": "",
+      "hora": "14:00",
+      "colorIzquierdo": "#cc0000",
+      "colorDerecho": "#111111",
+      "opciones": [
+        {
+          "nombre": "Canal 6",
+          "url": "https://dtwn0mjllww8x.cloudfront.net/0_3/index.m3u8",
+          "calidad": "1080p"
+        }
+      ]
+    },
+    {
+      "id": "toros-teletica",
+      "destacado": true,
+      "estado": "on",
+      "categoria": "COSTA RICA",
+      "competicion": "Toros Teletica",
+      "homeTeam": "Toros Teletica",
+      "homeLogo": "",
+      "awayTeam": "",
+      "awayLogo": "",
+      "hora": "19:30",
+      "colorIzquierdo": "#004b93",
+      "colorDerecho": "#111111",
+      "opciones": [
+        {
+          "nombre": "ONE SPORTS",
+          "url": "https://183.giatvcdn.com/giatv/giatv-teleuno/teleuno/playlist.m3u8",
+          "calidad": "1080p"
+        }
+      ]
+    }
+  ]
 }
